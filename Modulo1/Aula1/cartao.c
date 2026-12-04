@@ -3,7 +3,7 @@
 int main(void){
     printf("+--------------------------------------+\n");
     printf("|Nome: %s                          |\n", "Miguel");
-    printf("|Curso: %s                            |\n", "ADS");
+    printf("|Curso: %s                             |\n", "Análise e Desenvolvimento");
     printf("|Idade: %d                             |\n", 21);
     printf("|Inicial: %c                            |\n", 'M');
     printf("|Linguagem Favorita: %c                 |\n", 'C');

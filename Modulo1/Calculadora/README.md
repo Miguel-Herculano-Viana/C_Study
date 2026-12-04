@@ -1,4 +1,4 @@
-# Informações relevantes e aprendizados na calculadora
+# Informações relevantes da calculadora
 
 **Antes de Usar**
 
@@ -38,13 +38,30 @@ Esta calculadora é capaz de:
 - Realizar as operações básicas (+ - * /), o operador * de multiplicação pode ser substituido por x
 - Resto de divisões (%), esta operação foi melhorada pelo uso de fmod, que possibilita calcular o resto da divisão entre dois numeros flutuantes
 
+**Tabela de testes realizados**
+
+| Entrada | Saída | Código |
+| :--- | :--- | :--- |
+| `7 + 2` | `7.00 + 2.00 = 9.00` | `0` |
+| `7 - 10` | `7.00 - 10.00 = -3.00` | `0` |
+| `2.5 * 4` | `2.50 * 4.00 = 10.00` | `0` |
+| `7 / 2` | `7.00 / 2.00 = 3.50` | `0` |
+| `7+2` | `7.00 + 2.00 = 9.00` | `0` |
+| `-7 % 3` | `-7.00 % 3.00 = -1.00` | `0` |
+| `8 / 0` | `Erro: Impossivel dividir por 0` | `2` |
+| `8 % 0` | `Erro: Impossivel dividir por 0` | `2` |
+| `7.5 % 2` | `7.50 % 2.00 = 1.50` | `0` |
+| `1e15 % 2` | `1000000000000000.00 % 2.00 = 0.00` | `0` |
+| `7 ^ 2` | `Entrada invalida: Operador Desconhecido` | `1` |
+| `abc` | `Entrada inválida` | `1` |
+
 **Exemplo de operações validas:**
 
-- 2 x 2
-- 2 * 2
-- 15 + 5
-- 15 - 5
-- 25 / 20
-- 3 % 2
+- 2 x 2 -> 2.00 * 2.00 = 4.00
+- 2 * 2 -> 2.00 * 2.00 = 4.00
+- 15 + 5 -> 15.00 + 5.00 = 20.00
+- 15 - 5 -> 15.00 - 5.00 = 10.00
+- 20 / 10 -> 20.00 / 10.00 = 2.00
+- 3 % 2 -> 3.00 % 2.00 = 1.00
 
 - Todas as operações podem ser feitas com Inteiros, Floats ou Doubles
