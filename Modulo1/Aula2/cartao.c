@@ -6,7 +6,7 @@ int main(void){
     char inicial = 'M';
     char nome[] = "Miguel";
     char curso[] = "Analise e Desenvolvimento";
-    char linguagem[] = "C"
+    char linguagem[] = "C";
     
     printf("+--------------------------------------------------------+\n");
     printf("| Nome: %-48s |\n", nome);

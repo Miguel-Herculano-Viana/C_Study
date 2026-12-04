@@ -6,4 +6,4 @@ Essa primeira parte do curso cobriu o básico, apresentando variáveis, operador
 
 Aprendi tambem a ler o terminal de erros durante a compilação, como achar a falha e a corrigir.
 
-Em UTF-8, letras com acentos e outras contam como 2 bytes, e caracteres normais contam como 1
+Em UTF-8, letras com acentos e outras contam como 2 bytes, e caracteres normais contam como 1, por exemplo no desafio cartao.c da Aula 2, trocar "Analise" por "Análise" faz com que seja necessário remover um espaço para que a barra direita fique alinhada, pois o printf conta quantos bytes exustem na linha, não quantos caracteres existem
