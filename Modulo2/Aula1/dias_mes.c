@@ -33,10 +33,8 @@ int main(){
             }
             break;
         default:
-            if(mes > 12 || mes <= 0){
-                printf("Mes Inexistente\n");
-                return 1;
-            }
+            printf("Mes Inexistente\n");
+            return 1;
             break;
         }
     printf("o mes %d de %d tem %d dias\n", mes, ano, dias);
