@@ -10,5 +10,5 @@ Como ele se comporta como uma flag e executa o que vem abaixo da selecionada, po
 
 O switch rejeita algumas coisas como condição:
 - Condição com double
-- Condição variavel
-- 
+- Condição variavel (Tanto normal como Const)
+- Dois casos iguais
