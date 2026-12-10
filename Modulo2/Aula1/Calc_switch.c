@@ -16,6 +16,7 @@ int main(){
         return 1;
     }
 
+    //Este bloco normaliza a entrada da multiplicação, forçando sempre o mesmo operador independente se a entrada é '*', 'x' ou 'X', deixando o codigo mais facil de ler e compreender
     if(operator == '*' || operator == 'x' || operator == 'X'){
         operator = '*';
     }
